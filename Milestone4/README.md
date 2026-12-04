@@ -317,11 +317,13 @@ A knowledge question answered with a numbered source citation (taken from the GP
 
 **Mentor:** Mohamedsipli M (Infosys Springboard)
 
-| Name | Role / contribution | GitHub |
-|---|---|---|
-| Varsha Spoorthi Shree Narravula | Docker packaging, AI modes, Copilot tuning, UI | `@<github-id>` |
-| `<Team member 2>` | `<contribution>` | `@<github-id>` |
-| `<Team member 3>` | `<contribution>` | `@<github-id>` |
-| `<Team member 4>` | `<contribution>` | `@<github-id>` |
+| Name | Role / contribution |
+|---|---|
+| Varsha Spoorthi Shree Narravula | Presentation, UI |
+| Ayush Kumar Singh | Added 200+ Unanswered Questions |
+| Madhavi Devendra Katekhaye | Presentation |
+| Kaushik B | Copilot fine tuning |
+| Sidhesh Kumar | Presentation |
+
 
 Repository: `infosys-franchise-ai` · Directory: `Milestone4/`
