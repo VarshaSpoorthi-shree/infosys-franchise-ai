@@ -1,0 +1,9 @@
+# Extra packages for AI modes FULL / LITE (NVIDIA GPU). Installed only when INSTALL_AI=1 (docker-compose.gpu.yml).
+torch>=2.3
+transformers>=4.44
+accelerate>=0.33
+bitsandbytes>=0.43
+sentence-transformers>=3.0
+sentencepiece>=0.2
+huggingface_hub>=0.24
+hf_transfer>=0.1.6

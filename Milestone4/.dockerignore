@@ -1,0 +1,13 @@
+.git
+.env
+**/__pycache__
+**/*.pyc
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/runtime_data
+kb
+*.zip
+*.pptx
+*.pdf
+screenshots

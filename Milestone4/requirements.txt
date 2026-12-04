@@ -1,0 +1,18 @@
+# Runtime for AI mode OFF (CPU, no models). The Copilot uses SQL + BM25 knowledge base + taught answers.
+fastapi>=0.110,<1
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pyjwt>=2.8
+httpx>=0.27
+requests>=2.31
+pandas>=2.1,<3
+numpy>=1.26,<3
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+reportlab>=4.0
+pdfplumber>=0.11
+vaderSentiment>=3.3.2
+langdetect>=1.0.9
+langgraph>=0.2
+tabulate>=0.9

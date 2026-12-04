@@ -1,0 +1,22 @@
+# NVIDIA GPU machines (needs the NVIDIA Container Toolkit / Docker Desktop GPU support):
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up --build
+# AI_MODE auto picks FULL (GPU >= 12 GB) or LITE (4-8 GB, 4-bit). Force one with AI_MODE=full|lite|off in .env.
+services:
+  app:
+    build:
+      args:
+        INSTALL_AI: "1"
+    image: franchiseops-ai:gpu
+    environment:
+      AI_MODE: ${AI_MODE_GPU:-auto}
+    volumes:
+      - hf_cache:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+volumes:
+  hf_cache:
